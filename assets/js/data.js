@@ -245,7 +245,7 @@ window.VMB_DATA = {
       "name": "Karlstads moské",
       "city": "Karlstad",
       "year": "Oct 2024",
-      "cost": 4200000,
+      "cost": 21000000,
       "collected": 840000,
       "progress": 20,
       "status": "active",
