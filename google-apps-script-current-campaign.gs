@@ -1,5 +1,5 @@
 /**
- * Google Apps Script Web App for Vi Mår Bra current campaign.
+ * Google Apps Script Web App for VMB current campaign.
  *
  * Supports both layouts:
  * 1) key in column A and value in column B

@@ -1,8 +1,8 @@
 (function () {
   const texts = {
     ar: {
-      siteName: 'Vi Mår Bra',
-      siteTagline: 'حملة إعمار وتطوير المساجد في السويد',
+      siteName: 'VMB',
+      siteTagline: 'حملة أعمار وتطوير المساجد في السويد',
       navHome: 'الرئيسية', navCampaigns: 'الحملات السابقة', navCurrent: 'الحملة الحالية', navMembership: 'العضوية', navAbout: 'من نحن', navContact: 'تواصل معنا',
       heroEyebrow: 'معاً نصنع صدقة جارية',
       heroTitle: 'حملة خيرية لإعمار وتطوير المساجد في السويد',
@@ -10,7 +10,7 @@
       heroCta1: 'اشتراك الآن', heroCta2: 'شاهد الإنجازات', heroBubble1: '25 مسجدًا في مسيرة العطاء', heroBubble2: 'شفافية مباشرة وأرقام حية',
       stat1: 'مسجدًا ساهمنا فيه', stat2: 'إجمالي الميزانية', stat3: 'مشاريع مكتملة', stat4: 'لغتان',
       homeBlockTitle: 'منصة تجمع الأمانة والثقة والوضوح', homeBlockText: 'تم تصميم الموقع ليقدم رحلة متكاملة: قصة الحملة، إنجازات سابقة، حملة حالية متصلة بالتحديثات، عضوية داعمة، ووسائل تواصل وتبرع سهلة على كل جهاز.',
-      whyTitle: 'لماذا Vi Mår Bra مختلفة؟', whyLead: 'ليست مجرد صفحة تبرع، بل واجهة مؤثرة توضح أين يذهب الدعم وكيف يتحول إلى صدقة جارية تخدم بيوت الله والمجتمع.',
+      whyTitle: 'لماذا VMB مختلفة؟', whyLead: 'ليست مجرد صفحة تبرع، بل واجهة مؤثرة توضح أين يذهب الدعم وكيف يتحول إلى صدقة جارية تخدم بيوت الله والمجتمع.',
       feat1t: 'شفافية مباشرة', feat1d: 'عرض واضح للأرقام والمستهدف ونسبة التقدم بما يعزز الثقة لدى الزائر والمتبرع.',
       feat2t: 'خريطة الإنجاز', feat2d: 'كل مسجد يظهر على خريطة السويد مع نافذة معلومات مختصرة وسهلة.',
       feat3t: 'أمانة في العرض', feat3d: 'عرض أمين للحملات والبيانات والحالة الحالية لكل مشروع دون مبالغة أو غموض.',
@@ -19,27 +19,26 @@
       previewTitle: 'نماذج من الحملات السابقة', previewLead: 'كل بطاقة تمثل مشروعًا حقيقيًا ساهمت فيه الحملة داخل مدن السويد.',
       donateTitle: 'كن جزءًا من صدقة جارية ممتدة', donateText: 'اختر الوسيلة الأنسب لك وادعم إعمار وتطوير المساجد في مختلف المدن السويدية.',
       donateSwish: 'التبرع عبر Swish', donateStripe: 'التبرع عبر Stripe', donatePaypal: 'التبرع عبر PayPal',
-      campaignsTitle: 'الحملات السابقة والإنجازات', campaignsLead: 'خريطة وقائمة توضح لكل مسجد: تم جمع، المبلغ الكامل، النسبة، وحالة المشروع.',
+      campaignsTitle: 'الحملات السابقة والإنجازات', campaignsLead: 'خريطة وقائمة توضح لكل مسجد: النسبة، وحالة المشروع.',
       totalCollected: 'إجمالي ما جمعناه', totalMosques: 'إجمالي المساجد', completedProjects: 'اكتمل جمع المبلغ', totalFull: 'إجمالي المبالغ الكاملة',
       currentTitle: 'الحملة الحالية', currentLead: 'الحملة الحالية مستقلة عن الحملات السابقة، وتُعرض أرقامها بشكل واضح ومباشر مع تحديثات متواصلة.',
       goal: 'المبلغ الكامل', raised: 'المبلغ المحصل', remaining: 'المبلغ المتبقي', lastUpdated: 'آخر تحديث', donateNow: 'ادعم الحملة الآن',
-      currentHint: 'هنا يتم تحديث كل مبلغ وكل تبرع لحظة بلحظة ليظهر للزائر مستوى التقدم ومسار الحملة بصورة واضحة وشفافة.', currentLocation: 'موقع الحملة الحالية', liveSync: 'تحديث مباشر', donationModalTitle: 'اختر طريقة التبرع للحملة الحالية', donationModalLead: 'اختر وسيلة التبرع الأنسب لك لدعم حملة Karlstad مباشرة.', donateViaSwish: 'تبرع سريع عبر سويش', donateViaStripe: 'تبرع بالبطاقة عبر Stripe', donateViaPaypal: 'تبرع عبر PayPal',
-      membershipTitle: 'عضوية داعمة مستمرة', membershipLead: 'ادخل كعضو مساهم وكن جزءًا من العطاء المستمر الذي يبني المساجد ويدعم المشاريع ذات الأولوية.',
-      membershipCardTitle: 'عضوية Vi Mår Bra', membershipCardText: 'الاشتراك يتم بشكل آمن عبر Stripe Checkout، ليكون دعمك الشهري ثابتًا وسهلًا.', membershipBtn: 'اشترك الآن',
+      currentHint: 'هنا يتم تحديث كل مبلغ وكل تبرع لحظة بلحظة ليظهر للزائر مستوى التقدم ومسار الحملة بصورة واضحة وشفافة.', currentLocation: 'موقع الحملة الحالية', liveSync: 'تحديث مباشر', donationModalTitle: 'اختر طريقة التبرع للحملة الحالية', donationModalLead: 'اختر وسيلة التبرع الأنسب لك لدعم حملة Gotland مباشرة.', donateViaSwish: 'تبرع سريع عبر سويش', donateViaStripe: 'تبرع بالبطاقة عبر Stripe', donateViaPaypal: 'تبرع عبر PayPal',      membershipTitle: 'عضوية داعمة مستمرة', membershipLead: 'ادخل كعضو مساهم وكن جزءًا من العطاء المستمر الذي يبني المساجد ويدعم المشاريع ذات الأولوية.',
+      membershipCardTitle: 'عضوية VMB', membershipCardText: 'الاشتراك يتم بشكل آمن عبر Stripe Checkout، ليكون دعمك الشهري ثابتًا وسهلًا.', membershipBtn: 'اشترك الآن',
       member1: 'مساهمة شهرية سهلة', member2: 'دعم أسرع للمشاريع ذات الأولوية', member3: 'وسيلة آمنة واحترافية للدفع', donationMethodsTitle: 'طرق التبرع الأخرى',
       aboutTitle: 'من نحن', aboutLead: 'منظمة غير ربحية تعمل على إعمار وتطوير المساجد داخل السويد، عبر حملات شفافة، شراكات مجتمعية، ودعم يركز على الأثر الحقيقي.',
       missionTitle: 'رسالتنا', missionText: 'توجيه التبرعات إلى مشاريع المساجد التي تحتاج تطويرًا أو توسعة أو تجهيزًا، مع عرض النتائج للمجتمع والمتبرعين بوضوح ومسؤولية.',
-      visionTitle: 'رؤيتنا', visionText: 'أن تصبح Vi Mår Bra مرجعًا موثوقًا للمبادرات التي تمنح المساجد حضورًا أجمل، دورًا أوسع، ومكانة أقوى في المدن السويدية.',
+      visionTitle: 'رؤيتنا', visionText: 'أن تصبح VMB مرجعًا موثوقًا للمبادرات التي تمنح المساجد حضورًا أجمل، دورًا أوسع، ومكانة أقوى في المدن السويدية.',
       valuesTitle: 'قيمنا', value1: 'الشفافية', value2: 'الصدق', value3: 'الاستدامة', value4: 'الأمانة',
       contactTitle: 'تواصل معنا', contactLead: 'هل يحتاج مسجدكم دعماً؟ هل ترغب بالمساعدة أو التعاون؟ راسلنا مباشرة وسنعود إليكم بإذن الله.',
       whatsapp: 'واتساب', email: 'البريد الإلكتروني', sendMsg: 'أرسل رسالتك', name: 'الاسم الكامل', mosqueName: 'اسم المسجد', phone: 'رقم الهاتف', message: 'رسالتك', submit: 'إرسال الطلب',
-      footerText: 'Vi Mår Bra — حملة غير ربحية لإعمار وتطوير المساجد في السويد.',
+      footerText: 'VMB — حملة أعمار وتطوير المساجد في السويد.',
       popupYear: 'التاريخ', popupCollected: 'تم جمع', popupFull: 'المبلغ الكامل', popupProgress: 'النسبة', popupStatus: 'حالة المشروع', fundingStatus: 'حالة جمع المبلغ',
       started: 'المشروع في بدايته', active: 'المشروع قيد التنفيذ', funded: 'تم جمع المبلغ، بانتظار الشراء', completed: 'المشروع مكتمل', fundingComplete: 'اكتمل جمع المبلغ', fundingOpen: 'جمع التبرعات مستمر', currency: 'KR',
       locationLabel: 'الموقع', amountLive: 'تحديثات مستمرة', contactSuccess: 'شكراً لك. تم تجهيز النموذج لإرسال رسالتك مباشرة إلى بريد المنظمة.'
     },
     sv: {
-      siteName: 'Vi Mår Bra',
+      siteName: 'VMB',
       siteTagline: 'Kampanj för att bygga och utveckla moskéer i Sverige',
       navHome: 'Hem', navCampaigns: 'Tidigare kampanjer', navCurrent: 'Aktuell kampanj', navMembership: 'Medlemskap', navAbout: 'Om oss', navContact: 'Kontakt',
       heroEyebrow: 'Tillsammans skapar vi en sadaqa jariya',
@@ -48,7 +47,7 @@
       heroCta1: 'Bli medlem nu', heroCta2: 'Se resultaten', heroBubble1: '25 moskéer i resan', heroBubble2: 'Live siffror och tydlig transparens',
       stat1: 'Moskéer vi har stöttat', stat2: 'Total budget', stat3: 'Slutförda projekt', stat4: 'Två språk',
       homeBlockTitle: 'En plattform som förenar ärlighet, förtroende och tydlighet', homeBlockText: 'Sajten berättar kampanjens historia, visar tidigare insatser, presenterar en aktuell kampanj med live-data, erbjuder medlemskap och gör kontakt och donation enkel på alla enheter.',
-      whyTitle: 'Varför är Vi Mår Bra annorlunda?', whyLead: 'Det här är inte bara en donationssida. Det är en upplevelse som tydliggör vart stödet går och hur det blir till en bestående välgörenhet för Allahs hus och samhället.',
+      whyTitle: 'Varför är VMB annorlunda?', whyLead: 'Det här är inte bara en donationssida. Det är en upplevelse som tydliggör vart stödet går och hur det blir till en bestående välgörenhet för Allahs hus och samhället.',
       feat1t: 'Direkt transparens', feat1d: 'Tydlig visning av belopp, mål och procent som stärker besökarens förtroende.',
       feat2t: 'Karta över insatserna', feat2d: 'Varje moské visas på Sverigekartan med en snabb informationsruta.',
       feat3t: 'Tillit och trovärdighet', feat3d: 'Responsiv, snabb och stilren design med stöd för både arabiska och svenska.',
@@ -57,21 +56,21 @@
       previewTitle: 'Urval av tidigare kampanjer', previewLead: 'Varje kort representerar ett verkligt projekt som kampanjen har bidragit till i Sverige.',
       donateTitle: 'Bli en del av en pågående sadaqa jariya', donateText: 'Välj det sätt som passar dig bäst och stöd renovering och utveckling av moskéer i hela Sverige.',
       donateSwish: 'Donera via Swish', donateStripe: 'Donera via Stripe', donatePaypal: 'Donera via PayPal',
-      campaignsTitle: 'Tidigare kampanjer och resultat', campaignsLead: 'Karta och lista som visar för varje moské: insamlat belopp, fullt belopp, procent och projektstatus.',
+      campaignsTitle: 'Tidigare kampanjer och resultat', campaignsLead: 'Karta och lista som visar för varje moské: procent och projektstatus.',
       totalCollected: 'Totalt insamlat av oss', totalMosques: 'Antal moskéer', completedProjects: 'Insamling klar', totalFull: 'Totala projektbelopp',
       currentTitle: 'Aktuell kampanj', currentLead: 'Siffrorna för den aktuella kampanjen visas tydligt och uppdateras löpande utan koppling till tidigare kampanjer.',
       goal: 'Fullt mål', raised: 'Insamlat', remaining: 'Kvar', lastUpdated: 'Senast uppdaterad', donateNow: 'Stöd kampanjen nu',
-      currentHint: 'Här uppdateras varje belopp och varje donation löpande så att besökaren ser kampanjens utveckling tydligt och transparent.', currentLocation: 'Plats för aktuell kampanj', liveSync: 'Direkt uppdatering', donationModalTitle: 'Välj donationssätt för den aktuella kampanjen', donationModalLead: 'Välj det sätt som passar dig bäst för att stödja Karlstad direkt.', donateViaSwish: 'Snabb donation via Swish', donateViaStripe: 'Kortbetalning via Stripe', donateViaPaypal: 'Donation via PayPal',
+      currentHint: 'Här uppdateras varje belopp och varje donation löpande så att besökaren ser kampanjens utveckling tydligt och transparent.', currentLocation: 'Plats för aktuell kampanj', liveSync: 'Direkt uppdatering', donationModalTitle: 'Välj donationssätt för den aktuella kampanjen', donationModalLead: 'Välj det sätt som passar dig bäst för att stödja Gotland direkt.', donateViaSwish: 'Snabb donation via Swish', donateViaStripe: 'Kortbetalning via Stripe', donateViaPaypal: 'Donation via PayPal',
       membershipTitle: 'Löpande stödmedlemskap', membershipLead: 'Bli stödmedlem och var med i ett kontinuerligt givande som bygger moskéer och stärker prioriterade projekt.',
-      membershipCardTitle: 'Vi Mår Bra-medlemskap', membershipCardText: 'Anslutningen sker säkert via Stripe Checkout så att ditt månatliga stöd blir enkelt och professionellt.', membershipBtn: 'Bli medlem nu',
+      membershipCardTitle: 'VMB-medlemskap', membershipCardText: 'Anslutningen sker säkert via Stripe Checkout så att ditt månatliga stöd blir enkelt och professionellt.', membershipBtn: 'Bli medlem nu',
       member1: 'Enkel återkommande gåva', member2: 'Snabbare stöd till prioriterade projekt', member3: 'Säker och professionell betalning', donationMethodsTitle: 'Andra donationssätt',
       aboutTitle: 'Om oss', aboutLead: 'En ideell organisation som arbetar för att bygga upp och utveckla moskéer i Sverige genom transparenta kampanjer, lokala samarbeten och stöd med verklig påverkan.',
       missionTitle: 'Vårt uppdrag', missionText: 'Att rikta donationer till mosképrojekt som behöver utveckling, utbyggnad eller utrustning och att visa resultaten tydligt för både samhälle och givare.',
-      visionTitle: 'Vår vision', visionText: 'Att Vi Mår Bra ska bli en pålitlig referens för initiativ som ger moskéer ett starkare uttryck, större roll och djupare förankring i svenska städer.',
+      visionTitle: 'Vår vision', visionText: 'Att VMB ska bli en pålitlig referens för initiativ som ger moskéer ett starkare uttryck, större roll och djupare förankring i svenska städer.',
       valuesTitle: 'Våra värderingar', value1: 'Transparens', value2: 'Påverkan', value3: 'Hållbarhet', value4: 'Ansvar och amanah',
       contactTitle: 'Kontakta oss', contactLead: 'Behöver er moské stöd? Vill du hjälpa till eller samarbeta? Skriv till oss direkt så återkommer vi, in shaa Allah.',
       whatsapp: 'WhatsApp', email: 'E-post', sendMsg: 'Skicka ditt meddelande', name: 'Fullständigt namn', mosqueName: 'Moskéens namn', phone: 'Telefonnummer', message: 'Ditt meddelande', submit: 'Skicka förfrågan',
-      footerText: 'Vi Mår Bra — ideell kampanj för att bygga och utveckla moskéer i Sverige.',
+      footerText: 'VMB — ideell kampanj för att bygga och utveckla moskéer i Sverige.',
       popupYear: 'Datum', popupCollected: 'Insamlat', popupFull: 'Fullt belopp', popupProgress: 'Procent', popupStatus: 'Projektstatus', fundingStatus: 'Insamlingsstatus',
       fundingComplete: 'Insamlingen är klar', fundingOpen: 'Insamlingen pågår',
       started: 'Projektstart', active: 'Pågående', funded: 'Insamlingen klar, väntar på köp', completed: 'Slutförd', currency: 'KR',
@@ -81,16 +80,13 @@
 
   const data = window.VMB_DATA;
   data.mosques = (data.mosques || []).map((m) => {
-    const collected = Number(m.collected ?? (Number(m.progress) >= 100 ? m.cost : 0));
     let progress = Number(m.progress || 0);
     if (!Number.isFinite(progress)) progress = 0;
-    const fullAmount = Number(m.cost ?? m.fullAmount ?? 0);
-    return { ...m, collected, fullAmount, progress };
+    progress = Math.min(Math.max(progress, 0), 100);
+    return { ...m, progress };
   });
 
   const totals = {
-    collected: data.mosques.reduce((sum, m) => sum + Number(m.collected || 0), 0),
-    full: data.mosques.reduce((sum, m) => sum + Number(m.fullAmount || 0), 0),
     completed: data.mosques.filter(m => Number(m.progress) >= 100).length,
   };
   totals.active = data.mosques.filter(m => Number(m.progress) < 100).length;
@@ -130,7 +126,6 @@
   }
 
   function formatNumber(value, type='number') {
-    const activeLang = lang();
     const locale = 'en-US';
     const formatted = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 }).format(Number(value || 0));
     if (type === 'currency') return `${formatted} ${t('currency')}`;
@@ -183,7 +178,7 @@
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => el.placeholder = t(el.dataset.i18nPlaceholder));
     document.querySelectorAll('[data-lang-btn]').forEach(btn => btn.classList.toggle('active', btn.dataset.langBtn === activeLang));
     const titleMeta = document.querySelector('[data-page-title]');
-    if (titleMeta) document.title = `${titleMeta.dataset.pageTitle} | Vi Mår Bra`;
+    if (titleMeta) document.title = `${titleMeta.dataset.pageTitle} | VMB`;
     const year = document.getElementById('yearNow');
     if (year) year.textContent = new Date().getFullYear();
     syncCurrentCampaignPromos();
@@ -259,15 +254,15 @@
     target.innerHTML = data.mosques.slice(0, 6).map((m) => `
       <div class="col-md-6 col-xl-4 reveal">
         <div class="card-soft p-4 h-100">
-          <div class="d-flex justify-content-between align-items-start gap-3">
+          <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
             <div>
               <h5 class="fw-bold mb-1">${m.name}</h5>
               <div class="small-muted">${m.city} • ${m.year}</div>
             </div>
             <span class="badge-soft">${m.progress}%</span>
           </div>
-          <div class="small-muted mt-3">${t('popupCollected')}: ${formatNumber(m.collected, 'currency')}</div>
-          <div class="small-muted">${t('popupFull')}: ${formatNumber(m.fullAmount, 'currency')}</div>
+          <div class="progress mb-3"><div class="progress-bar" style="width:${m.progress}%"></div></div>
+          <div class="small-muted"><strong>${t('popupStatus')}:</strong> ${statusText(m.status)}</div>
         </div>
       </div>`).join('');
   }
@@ -282,14 +277,12 @@
           </div>
           <span class="badge-soft">${m.progress}%</span>
         </div>
-        <div class="row g-2 mb-3">
-          <div class="col-4"><div class="card-soft p-3 text-center h-100"><div class="small-muted mb-1">${t('popupCollected')}</div><strong>${formatNumber(m.collected, 'currency')}</strong></div></div>
-          <div class="col-4"><div class="card-soft p-3 text-center h-100"><div class="small-muted mb-1">${t('popupFull')}</div><strong>${formatNumber(m.fullAmount, 'currency')}</strong></div></div>
-          <div class="col-4"><div class="card-soft p-3 text-center h-100"><div class="small-muted mb-1">${t('popupProgress')}</div><strong>${m.progress}%</strong></div></div>
+        <div class="progress mb-3"><div class="progress-bar" style="width:${m.progress}%"></div></div>
+        <div class="row g-2">
+          <div class="col-6"><div class="card-soft p-3 text-center h-100"><div class="small-muted mb-1">${t('popupProgress')}</div><strong>${m.progress}%</strong></div></div>
+          <div class="col-6"><div class="card-soft p-3 text-center h-100"><div class="small-muted mb-1">${t('fundingStatus')}</div><strong>${fundingText(m)}</strong></div></div>
         </div>
-        <div class="progress mb-2"><div class="progress-bar" style="width:${Math.min(Number(m.progress)||0,100)}%"></div></div>
-        <div class="small-muted"><strong>${t('fundingStatus')}:</strong> ${fundingText(m)}</div>
-        <div class="small-muted"><strong>${t('popupStatus')}:</strong> ${statusText(m.status)}</div>
+        <div class="small-muted mt-3"><strong>${t('popupStatus')}:</strong> ${statusText(m.status)}</div>
       </div>`).join('');
   }
 
@@ -313,16 +306,7 @@
         </div>
         <span class="badge-soft">${Number(item.progress || 0).toFixed(1)}%</span>
       </div>
-      <div class="local-map-stats">
-        <div class="local-map-stat">
-          <span>${t('popupCollected')}</span>
-          <strong>${formatNumber(item.collected, 'currency')}</strong>
-        </div>
-        <div class="local-map-stat">
-          <span>${t('popupFull')}</span>
-          <strong>${formatNumber(item.fullAmount, 'currency')}</strong>
-        </div>
-      </div>
+      <div class="progress my-3"><div class="progress-bar" style="width:${Math.min(Number(item.progress) || 0, 100)}%"></div></div>
       <div class="small-muted"><strong>${t('fundingStatus')}:</strong> ${fundingText(item)}</div>
       ${item.status ? `<div class="small-muted"><strong>${t('popupStatus')}:</strong> ${statusText(item.status)}</div>` : ''}
     `;
@@ -616,8 +600,6 @@
     if (imageEl && resolvedImage) { imageEl.src = resolvedImage; imageEl.alt = c.title || t('currentTitle'); }
     if (imageLink) imageLink.href = '../current/';
     syncCurrentCampaignPromos(c);
-
-    
   }
 
   function hydrateLinks() {
@@ -836,9 +818,9 @@
       <div class="page-loader__content">
         <div class="page-loader__logo-wrap">
           <span class="page-loader__ring"></span>
-          <img class="page-loader__logo" src="${getBrandLogoSrc()}" alt="Vi Mår Bra">
+          <img class="page-loader__logo" src="${getBrandLogoSrc()}" alt="VMB">
         </div>
-        <div class="page-loader__name">Vi Mår Bra</div>
+        <div class="page-loader__name">VMB</div>
         <div class="page-loader__status">${loaderStatusText()}</div>
         <div class="page-loader__line"><span></span></div>
       </div>`;
@@ -880,7 +862,7 @@
       <div class="page-transition-curtain__pane"></div>
       <div class="page-transition-curtain__pane page-transition-curtain__pane--second"></div>
       <div class="page-transition-curtain__center">
-        <img src="${getBrandLogoSrc()}" alt="Vi Mår Bra">
+        <img src="${getBrandLogoSrc()}" alt="VMB">
       </div>`;
     document.body.appendChild(curtain);
     return curtain;

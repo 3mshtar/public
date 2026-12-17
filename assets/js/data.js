@@ -42,8 +42,8 @@ window.VMB_DATA = {
       "city": "Kalmar",
       "year": "Feb 2023",
       "cost": 6000000,
-      "collected": 1800000,
-      "progress": 30,
+      "collected": 5000000,
+      "progress": 70,
       "status": "active",
       "lat": 56.6634,
       "lng": 16.3568
@@ -114,8 +114,8 @@ window.VMB_DATA = {
       "city": "Vimmerby",
       "year": "Oct 2023 - Dec 2025",
       "cost": 3900000,
-      "collected": 2730000,
-      "progress": 70,
+      "collected": 3900000,
+      "progress": 100,
       "status": "active",
       "lat": 57.6658,
       "lng": 15.8554
@@ -246,8 +246,8 @@ window.VMB_DATA = {
       "city": "Karlstad",
       "year": "Oct 2024",
       "cost": 21000000,
-      "collected": 840000,
-      "progress": 20,
+      "collected": 18000000,
+      "progress": 70,
       "status": "active",
       "lat": 59.3793,
       "lng": 13.5036
@@ -270,8 +270,8 @@ window.VMB_DATA = {
       "city": "Vetlanda",
       "year": "Nov 2024 - Sep 2025",
       "cost": 7400000,
-      "collected": 6660000,
-      "progress": 90,
+      "collected": 7400000,
+      "progress": 100,
       "status": "active",
       "lat": 57.4289,
       "lng": 15.0778
@@ -282,8 +282,8 @@ window.VMB_DATA = {
       "city": "Östersund",
       "year": "Jan 2026",
       "cost": 3600000,
-      "collected": 2520000,
-      "progress": 70,
+      "collected": 3600000,
+      "progress": 100,
       "status": "active",
       "lat": 63.1792,
       "lng": 14.6357
@@ -294,39 +294,39 @@ window.VMB_DATA = {
       "city": "Katrineholm",
       "year": "Feb 2026",
       "cost": 1000000,
-      "collected": 750000,
-      "progress": 75,
+      "collected": 1000000,
+      "progress": 100,
       "status": "active",
       "lat": 58.9960,
       "lng": 16.2060
     }
   ],
   "currentCampaign": {
-    "title": "Karlstad",
-    "location": "Karlstad",
-    "goal": 10000000,
-    "raised": 5000000,
-    "remaining": 5000000,
+    "title": "Gotland",
+    "location": "Gotland",
+    "goal": 6000000,
+    "raised": 0,
+    "remaining": 0,
     "progress": 50,
     "imageUrl": "../assets/img/current-campaign-ar-umea.png",
     "imageUrlAr": "../assets/img/current-campaign-ar-umea.png",
     "imageUrlSv": "../assets/img/current-campaign-sv-umea.png",
     "updatedAt": "2026-04-29 05:18:48",
-    "notes": "الحملة الحالية مخصصة لدعم مشروع Karlstad.",
-    "lat": 59.3793,
-    "lng": 13.5036
+    "notes": "الحملة الحالية مخصصة لدعم مشروع Gotland.",
+    "lat": 57.469696,
+    "lng": 18.487759
   },
   "currentCampaignSheet": {
-    "appsScriptUrl": "",
+    "appsScriptUrl": "https://script.google.com/macros/s/AKfycbxWH_Rv5CLp8ZaVvcgi2bPkaIYTQOoHbTDdWdPQALQK_SSJZmRCF-nYj4QjHBsR9ZWP/exec",
     "csvUrl": "",
     "jsonUrl": "",
     "sourceLabel": "Static campaign data",
     "sheetName": "CurrentCampaign"
   },
   "currentCampaignLinks": {
-    "swish": "https://app.swish.nu/1/p/sw/?sw=1235699814",
-    "stripe": "https://buy.stripe.com/7sI5mSeKIg6NguIbII",
-    "paypal": "https://www.paypal.com/donate/?hosted_button_id=SH62QX2LQQPUE"
+    "swish": "https://app.swish.nu/1/p/sw/?sw=1232831543",
+    "stripe": "https://donate.stripe.com/9B64gzd5mctadFYaZgeIw00",
+    "paypal": "https://app.swish.nu/1/p/sw/?sw=1232831543"
   },
   "links": {
     "membership": "https://buy.stripe.com/9B6fZ91MD5Chdv2acKdwc02",

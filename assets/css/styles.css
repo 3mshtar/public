@@ -2901,3 +2901,31 @@ body {
     overflow-x: auto;
   }
 }
+/* Social media icons in footer */
+.social-links {
+  margin-top: 0.75rem;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1.15rem;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icon:hover {
+  background: var(--vmb-accent, #c89f4a);
+  color: #0b1f1c;
+  transform: translateY(-2px);
+}
+
+.social-icon i {
+  line-height: 1;
+}

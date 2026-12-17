@@ -1,14 +1,16 @@
 (function () {
   const data = window.VMB_DATA || {};
-  const MOSQUES = (data.mosques || []).map((m) => {
-    const collected = Number(m.collected ?? m.cost ?? 0) || 0;
-    const progress = Number(m.progress || 0) || 0;
-    let fullAmount = Number(m.fullAmount || 0) || 0;
-    if (!fullAmount) {
-      fullAmount = Number(m.cost) || (progress > 0 && progress < 100 ? Math.round((collected / (progress / 100)) / 1000) * 1000 : collected);
-    }
-    return { ...m, collected, fullAmount, progress };
-  });
+
+  // ✅ التعديل: ترتيب تنازلي حسب id → آخر مسجد أضفته يظهر أولًا
+  const MOSQUES = (data.mosques || [])
+    .slice()
+    .sort((a, b) => Number(b.id) - Number(a.id))
+    .map((m) => {
+      let progress = Number(m.progress || 0);
+      if (!Number.isFinite(progress)) progress = 0;
+      progress = Math.min(Math.max(progress, 0), 100);
+      return { ...m, progress };
+    });
 
   const MAP_STYLE_URL = 'https://api.maptiler.com/maps/streets-v4/style.json?key=57lMnWNn4izcfORali4H';
   const COLORS = {
@@ -126,8 +128,6 @@
         name: item.name,
         city: item.city,
         year: item.year,
-        collected: item.collected,
-        fullAmount: item.fullAmount,
         progress: item.progress,
         status: item.status || 'active'
       }
@@ -138,7 +138,23 @@
     return { type: 'FeatureCollection', features: items.map(makeFeature) };
   }
 
+  // ============================================================
+  // Past campaigns popup — بدون مبالغ، فقط النسبة
+  // ============================================================
   function popupMarkup(item) {
+    return `
+      <div class="map-popup">
+        <div class="map-popup-title">${escapeHtml(item.name)}</div>
+        <div class="map-popup-meta">${escapeHtml(item.city)}${item.year ? ` • ${escapeHtml(item.year)}` : ''}</div>
+        <div class="map-popup-line"><span>${tt('progressLabel')}</span><strong>${Number(item.progress || 0).toFixed(0)}%</strong></div>
+        <div class="map-popup-line"><span>${tt('fundingStatusLabel')}</span><strong>${fundingText(item)}</strong></div>
+      </div>`;
+  }
+
+  // ============================================================
+  // Current campaign popup — يحتفظ بالمبالغ
+  // ============================================================
+  function popupMarkupCurrent(item) {
     return `
       <div class="map-popup">
         <div class="map-popup-title">${escapeHtml(item.name)}</div>
@@ -159,6 +175,9 @@
     });
   }
 
+  // ============================================================
+  // البطاقة المحددة — بدون مبالغ
+  // ============================================================
   function selectedCardMarkup(item) {
     return `
       <div class="selected-project-card">
@@ -170,12 +189,7 @@
           </div>
           <span class="badge-soft">${Number(item.progress || 0).toFixed(0)}%</span>
         </div>
-        <div class="campaigns-feature-grid">
-          <div class="mini-stat-card"><span>${tt('collectedLabel')}</span><strong>${formatCurrency(item.collected)}</strong></div>
-          <div class="mini-stat-card"><span>${tt('fullLabel')}</span><strong>${formatCurrency(item.fullAmount)}</strong></div>
-          <div class="mini-stat-card"><span>${tt('progressLabel')}</span><strong>${Number(item.progress || 0).toFixed(0)}%</strong></div>
-        </div>
-        <div class="project-progress-wrap">
+        <div class="project-progress-wrap mt-3">
           <div class="d-flex justify-content-between small-muted mb-2"><span>${tt('progressLabel')}</span><strong>${Number(item.progress || 0).toFixed(0)}%</strong></div>
           <div class="progress"><div class="progress-bar" style="width:${Math.min(Number(item.progress || 0), 100)}%"></div></div>
         </div>
@@ -187,6 +201,9 @@
       </div>`;
   }
 
+  // ============================================================
+  // صف القائمة — بدون مبالغ
+  // ============================================================
   function projectRowMarkup(item, active) {
     return `
       <button type="button" class="campaigns-project-row${active ? ' is-active' : ''}" data-project-id="${item.id}">
@@ -197,13 +214,11 @@
           </div>
           <span class="badge-soft">${Number(item.progress || 0).toFixed(0)}%</span>
         </div>
-        <div class="campaigns-project-grid">
-          <div class="mini-stat-card"><span>${tt('collectedLabel')}</span><strong>${formatCurrency(item.collected)}</strong></div>
-          <div class="mini-stat-card"><span>${tt('fullLabel')}</span><strong>${formatCurrency(item.fullAmount)}</strong></div>
-          <div class="mini-stat-card"><span>${tt('progressLabel')}</span><strong>${Number(item.progress || 0).toFixed(0)}%</strong></div>
-        </div>
-        <div class="project-progress-wrap">
+        <div class="project-progress-wrap mt-2">
           <div class="progress"><div class="progress-bar" style="width:${Math.min(Number(item.progress || 0), 100)}%"></div></div>
+        </div>
+        <div class="small-muted mt-2">
+          <strong>${tt('fundingStatusLabel')}:</strong> ${fundingText(item)}
         </div>
       </button>`;
   }
@@ -605,9 +620,10 @@
           'circle-stroke-color': '#ffffff'
         }
       });
+      // ✅ الحملة الحالية تُظهر المبالغ (popupMarkupCurrent)
       new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 18 })
         .setLngLat([Number(item.lng), Number(item.lat)])
-        .setHTML(popupMarkup(item))
+        .setHTML(popupMarkupCurrent(item))
         .addTo(map);
     });
   }

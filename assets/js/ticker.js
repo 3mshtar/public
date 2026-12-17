@@ -27,8 +27,8 @@
   // ═══════════════════════════════════════════════════════
 
   const TICKER_ITEMS = [
-    { text: '🔔 تبرع الآن لحملة Karlstad — ساهم في بناء مسجد' },
-    { text: '🤝 Donera nu till Karlstad-kampanjen — var med och bygg' },
+    { text: '🔔 تبرع الآن لحملة Gotland — ساهم في بناء مسجد' },
+    { text: '🤝 Donera nu till Gotland-kampanjen — var med och bygg' },
     { text: '📍 شفافية كاملة — تابع تقدم كل حملة مباشرة' },
     { text: '📍 Full transparens — följ varje kampanj live' },
     { text: 'شاهد جميع الحملات', url: '/campaigns/' },
@@ -118,30 +118,24 @@
     // إنشاء الشريط
     const ticker = buildTicker();
 
-    // ═══════════════════════════════════════════════════
     // تخصيص الخلفية
-    // ═══════════════════════════════════════════════════
     if (TICKER_CONFIG.backgroundColor) {
       ticker.style.backgroundImage = TICKER_CONFIG.backgroundColor;
       ticker.style.background = TICKER_CONFIG.backgroundColor;
     }
 
-    // ═══════════════════════════════════════════════════
     // تخصيص لون النص
-    // ═══════════════════════════════════════════════════
     if (TICKER_CONFIG.textColor) {
       ticker.style.color = TICKER_CONFIG.textColor;
     }
 
-    // ═══════════════════════════════════════════════════
-    // تحريك الألوان (Gradient Animation)
-    // ═══════════════════════════════════════════════════
+    // تحريك الألوان
     if (TICKER_CONFIG.animateBackground && TICKER_CONFIG.backgroundColor) {
       ticker.style.backgroundSize = TICKER_CONFIG.backgroundColorSize || '400% 100%';
       ticker.style.animation = 'vmbTickerGradient ' + (TICKER_CONFIG.backgroundSpeed || 15) + 's ease infinite';
     }
 
-    // إدخال الشريط قبل `body` مباشرة (فوق كل شيء)
+    // إدخال الشريط في أعلى الصفحة
     const body = document.body;
     if (body.firstChild) {
       body.insertBefore(ticker, body.firstChild);
