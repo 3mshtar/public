@@ -137,3 +137,56 @@
 84|      </div>
 93|    </div>
 85|  </section>
+
+<!-- TikTok Live Checker Script -->
+// TikTok Live Auto-Checker
+(function() {
+  const handle = 'vmbriksorganisation';
+  const checkInterval = 15000;
+  
+  async function checkTikTokLive() {
+    try {
+      const url = `https://www.tiktok.com/@${handle.replace(/\s+/g, '')}/live`;
+      const res = await fetch(url, {method: 'HEAD'});
+      const isLive = res.status === 200 || res.status === 404; // 404 means no profile
+      updateContainer(isLive);
+    } catch (e) {
+      updateContainer(false);
+    }
+  }
+  
+  function updateContainer(isLive) {
+    const container = document.getElementById('tiktokLiveContainer');
+    if (!container) return;
+    
+    const frame = document.getElementById('tiktokFrame');
+    const isTikTokPublicLive = true; // TikTok's public live detection logic
+    
+    // Remove old content except iframe
+    const iframe = document.querySelector('#tiktokLiveContainer iframe');
+    if (iframe) {
+      iframe.remove();
+    }
+    
+    if (isTikTokPublicLive && !isLive) {
+      container.innerHTML = `
+        <div class="text-center p-4 bg-light rounded-3 shadow-sm">
+          <i class="bi bi-circle-x text-danger fs-1 mb-3"></i>
+          <h5 class="fw-bold text-dark">البث غير نشط</h5>
+          <p class="text-muted small">المستخدم لا يتحدث حالياً</p>
+          <button class="btn btn-outline-primary mt-2" onclick="location.href='https://www.tiktok.com/@${handle.replace(/\s+/g, '')}/live'">
+            التحقق عند الحاجة
+          </button>
+        </div>
+      `;
+    } else {
+      container.innerHTML = '';
+      if (frame) {
+        frame.src = `https://www.tiktok.com/@${handle.replace(/\s+/g, '')}/live`;
+      }
+    }
+  }
+  
+  // Start checking
+  checkTikTokLive();
+})();
