@@ -1,0 +1,139 @@
+1|<!doctype html>
+2|<html lang="ar" dir="rtl">
+3|<head>
+4|  <meta charset="utf-8">
+5|  <meta name="viewport" content="width=device-width, initial-scale=1">
+6|  <meta name="description" content="VMB - حملة أعمار وتطوير المساجد في السويد">
+7|  <title data-page-title="Gotland">Gotland  | VMB</title>
+8|  <link rel="icon" type="image/png" href="../assets/img/logo-emblem.png">
+9|  <link rel="preconnect" href="https://fonts.googleapis.com">
+10|  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+11|  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+12|  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet" id="bootstrapCss">
+13|  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+14|  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+15|  <link href="../assets/css/styles.css?v=karlstad20" rel="stylesheet">
+16|</head>
+17|<body class="">
+18|  <div class="topbar">
+19|    <nav class="navbar navbar-expand-lg">
+20|      <div class="container py-2">
+21|        <a class="navbar-brand d-flex align-items-center gap-3" href="/">
+22|          <span class="brand-mark"><img src="../assets/img/logo-header-vmboutline.png" alt="VMB emblem"></span>
+23|          <span class="brand-copy"><span class="brand-name">VMB</span><span class="brand-sub" data-i18n="siteTagline"></span></span>
+24|        </a>
+25|        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+26|        <div class="collapse navbar-collapse" id="mainNav">
+27|          <ul class="navbar-nav mx-auto gap-lg-1">
+28|            <li class="nav-item"><a class="nav-link" href="../" data-i18n="navHome"></a></li>
+29|            <li class="nav-item"><a class="nav-link" href="/campaigns/" data-i18n="navCampaigns"></a></li>
+30|            <li class="nav-item"><a class="nav-link active" href="/current/" data-i18n="navCurrent"></a></li>
+31|            <li class="nav-item"><a class="nav-link" href="/membership/" data-i18n="navMembership"></a></li>
+32|            <li class="nav-item"><a class="nav-link" href="/about/" data-i18n="navAbout"></a></li>
+33|            <li class="nav-item"><a class="nav-link" href="/contact/" data-i18n="navContact"></a></li>
+34|          </ul>
+35|          <div class="btn-group mt-3 mt-lg-0">
+36|            <button class="btn btn-lang" data-lang-btn="ar">AR</button>
+37|            <button class="btn btn-lang" data-lang-btn="sv">SV</button>
+38|          </div>
+39|        </div>
+40|      </div>
+41|    </nav>
+42|  </div>
+43|
+44|  <section class="page-hero">
+45|    <div class="container">
+46|      <div class="panel reveal pattern-islamic">
+47|        <div class="row g-4 align-items-center">
+48|          <div class="col-lg-8">
+49|            <div class="highlight-line"></div>
+50|            <h1 class="section-title mb-3" data-i18n="currentTitle"></h1>
+51|            <p class="section-text mb-0" data-i18n="currentLead"></p>
+52|          </div>
+53|          <div class="col-lg-4">
+54|            <div class="gold-callout p-4">
+55|              <div class="d-flex align-items-center gap-2 text-white mb-2"><i class="bi bi-broadcast-pin"></i><span data-i18n="liveSync"></span></div>
+56|              <div class="small text-white-50" data-i18n="amountLive"></div>
+57|            </div>
+58|          </div>
+59|        </div>
+60|      </div>
+61|    </div>
+62|  </section>
+63|
+64|  <section class="section-pad pt-0">
+65|    <div class="container">
+66|      <div class="row g-4 align-items-stretch">
+67|        <div class="col-lg-7 reveal">
+68|          <div class="panel p-4 p-lg-5 h-100" id="currentCampaignBox">
+69|            <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+70|              <div>
+71|                <div class="eyebrow mb-3"><i class="bi bi-heart-pulse"></i> <span data-i18n="currentTitle"></span></div>
+72|                <h2 class="section-title mb-2" id="currentTitleText">Gotland</h2>
+73|                <div class="small-muted"><span data-i18n="currentLocation"></span>: <strong id="currentLocationText">Gotland</strong></div>
+74|              </div>
+75|            </div>
+76|            <div class="metric-strip mb-4">
+77|              <div class="metric-mini"><div class="kpi-value fs-3" id="goalValue"><span data-animate-number>0 KR</span></div><div class="small-muted" data-i18n="goal"></div></div>
+78|              <div class="metric-mini"><div class="kpi-value fs-3" id="raisedValue"><span data-animate-number>0 KR</span></div><div class="small-muted" data-i18n="raised"></div></div>
+79|              <div class="metric-mini"><div class="kpi-value fs-3" id="remainingValue"><span data-animate-number>0 KR</span></div><div class="small-muted" data-i18n="remaining"></div></div>
+80|            </div>
+81|            <div class="d-flex justify-content-between small-muted mb-2"><span data-i18n="popupProgress"></span><strong id="currentProgressLabel">0%</strong></div>
+82|            <div class="progress mb-4"><div class="progress-bar" id="currentProgressBar" style="width:0%"></div></div>
+83|            <div class="d-flex flex-wrap justify-content-between gap-3 align-items-center mb-4">
+73|              <div class="small-muted"><span data-i18n="lastUpdated"></span>: <strong id="lastUpdatedValue" class="badge bg-primary">Live</strong></div>
+84|              <button class="btn btn-vmb" type="button" data-bs-toggle="modal" data-bs-target="#currentDonateModal" data-i18n="donateNow"></button>
+75|            </div>
+86|            <div class="card-soft p-3"><span id="currentCampaignNote"></span></div>
+87|          </div>
+76|        </div>
+89|        <div class="col-lg-5 reveal">
+77|          <div class="panel p-3 mb-4 text-center">
+80|            <!-- TikTok Live Embed Container -->
+78|            <div id="tiktokLiveContainer" class="mb-3">
+81|              <iframe id="tiktokFrame" 
+82|                src="https://www.tiktok.com/@vmbriksorganisation/live" 
+83|                scrolling="no" 
+84|                border="0" 
+85|                frameborder="0" 
+86|                allowfullscreen>
+87|              </iframe>
+81|            </div>
+79|            <a id="currentCampaignImageLink" href="/current/" class="d-block">
+82|              <!-- TikTok Live Checker Link (alternative when not live) -->
+80|              <a id="tiktokLiveCheckerLink" href="https://www.domhaul.com/tiktok-live-checker?q=vmbriksorganisation" target="_blank" class="btn btn-outline-warning d-inline-flex align-items-center gap-2">
+83|                <i class="bi bi-tiktok"></i>
+84|                <span data-i18n="checkLiveNow" style="white-space: nowrap;">تأكد من البث مباشرة</span>
+78|              </a>
+85|            </div>
+90|            <img id="currentCampaignImage" src="../assets/img/current-campaign-ar-umea.png?v=karlstad20" alt="Gotland campaign poster" class="img-fluid rounded-4 shadow-sm">
+86|          </div>
+81|          <!-- Campaign Image (fallback when no live) -->
+79|        <div class="col-lg-5 reveal">
+82|            <div class="panel p-3 mb-4 text-center">
+87|              <a id="currentCampaignImageLink" href="/current/" class="d-block">
+91|                <img id="currentCampaignImage" src="../assets/img/current-campaign-ar-umea.png?v=karlstad20" alt="Gotland campaign poster" class="img-fluid rounded-4 shadow-sm">
+88|              </a>
+84|            </div>
+85|        </div>
+86|      </div>
+91|    </div>
+92|  </section>
+93|
+79|        <div class="col-lg-5 reveal">
+80|          <div class="panel p-3 mb-4 text-center">
+92|            <!-- TikTok Live Embed Container -->
+81|            <div id="tiktokLiveContainer" class="mb-3">
+82|              <iframe id="tiktokFrame" 
+83|                src="https://www.tiktok.com/@vmbriksorganisation/live" 
+84|                scrolling="no" 
+85|                border="0" 
+86|                frameborder="0" 
+87|                allowfullscreen>
+88|              </iframe>
+90|            </div>
+82|          </div>
+83|        </div>
+84|      </div>
+93|    </div>
+85|  </section>
